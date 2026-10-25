@@ -1,5 +1,8 @@
 import Image from "next/image";
 
+import { products } from "./data/products";
+import ProductCard from "./components/ProductCard";
+
 export default function Home() {
   return (
     <main>
@@ -17,15 +20,14 @@ export default function Home() {
       <section className="p-8 text-center">
         <h3 className="text-2xl font-bold mb-4">Products</h3>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div className="bg-white border p-4 h-40 flex items-center justify-start">
-            Product 1
-          </div>
-          <div className="bg-white border p-4 h-40 flex items-center justify-center">
-            Product 2
-          </div>
-          <div className="bg-white border p-4 h-40 flex items-center justify-end">
-            Product 3
-          </div>
+          {products.map((product) => (
+            <ProductCard
+              key={product.id}
+              id={product.id}
+              name={product.name}
+              price={product.price}
+            />
+          ))}
         </div>
       </section>
     </main>
