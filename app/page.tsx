@@ -11,7 +11,10 @@ export default function Home() {
       </header>
 
       <section className="bg-gray-100 p-8 text-center">
-        <h2 className="text-4xl font-bold mb-2"> Welcome to My Store! </h2>
+        <h2 className="text-4xl font-bold mb-2">
+          {" "}
+          Welcome to My CoffeeStore!{" "}
+        </h2>
         <p className="text-gray-600">
           Quality Products, straight to your door.
         </p>
